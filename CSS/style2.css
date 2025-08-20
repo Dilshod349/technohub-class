@@ -1,0 +1,24 @@
+body {
+    text-align: center;
+}
+
+table {
+    border: 1px solid white;
+     border-collapse: collapse;
+     
+}
+
+tr , td {
+    border: 1px solid gray;
+    
+}
+
+thead , th {
+    background-color: rgb(79, 79, 221);
+    color: white;
+}
+
+tbody tr:hover {
+  background-color: #d0e1ff;
+  cursor: pointer;
+}
